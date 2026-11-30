@@ -38,7 +38,7 @@ I've been working on the PCB a lot. First, I lost my previous PCB design 😅 My
 </p>
 
 <p align="center">
-  <img src="Images/Screenshot_21-11-2026_15247_easyeda.com.jpeg" width="85%" alt="PCB design November 21">
+  <img src="Images/Screenshot_20-11-2026_215922_easyeda.com.jpeg" width="85%" alt="PCB design November 21">
 </p>
 
 ---
